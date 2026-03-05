@@ -1,0 +1,32 @@
+digraph
+{
+rankdir=TB;
+nodesep=0.4;
+ranksep=1.0;
+  label ="leaf_constructor(&tree, 10);";
+labelloc=t;
+leaf_0x603000001bd0 [label = "{index = 0x603000001bd0 | val = 11 | {left = 0x603000001c90 | right = 0x603000001c00}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001c90 [label = "{index = 0x603000001c90 | val = 5 | {left = 0x603000001db0 | right = 0x603000001d20}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001db0 [label = "{index = 0x603000001db0 | val = 3 | {left = 0x0 | right = 0x0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001d20 [label = "{index = 0x603000001d20 | val = 9 | {left = 0x603000001d50 | right = 0x603000001de0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001d50 [label = "{index = 0x603000001d50 | val = 6 | {left = 0x0 | right = 0x603000001d80}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001d80 [label = "{index = 0x603000001d80 | val = 7 | {left = 0x0 | right = 0x0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001de0 [label = "{index = 0x603000001de0 | val = 10 | {left = 0x0 | right = 0x0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001c00 [label = "{index = 0x603000001c00 | val = 22 | {left = 0x603000001cc0 | right = 0x603000001c30}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001cc0 [label = "{index = 0x603000001cc0 | val = 17 | {left = 0x603000001cf0 | right = 0x0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001cf0 [label = "{index = 0x603000001cf0 | val = 15 | {left = 0x0 | right = 0x0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001c30 [label = "{index = 0x603000001c30 | val = 33 | {left = 0x603000001c60 | right = 0x0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+leaf_0x603000001c60 [label = "{index = 0x603000001c60 | val = 23 | {left = 0x0 | right = 0x0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+  leaf_0x603000001bd0 -> leaf_0x603000001c90;
+  leaf_0x603000001c90 -> leaf_0x603000001db0;
+  leaf_0x603000001c90 -> leaf_0x603000001d20;
+  leaf_0x603000001d20 -> leaf_0x603000001d50;
+  leaf_0x603000001d50 -> leaf_0x603000001d80;
+  leaf_0x603000001d20 -> leaf_0x603000001de0;
+  leaf_0x603000001bd0 -> leaf_0x603000001c00;
+  leaf_0x603000001c00 -> leaf_0x603000001cc0;
+  leaf_0x603000001cc0 -> leaf_0x603000001cf0;
+  leaf_0x603000001c00 -> leaf_0x603000001c30;
+  leaf_0x603000001c30 -> leaf_0x603000001c60;
+
+}

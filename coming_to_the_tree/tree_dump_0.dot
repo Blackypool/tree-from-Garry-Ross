@@ -1,0 +1,10 @@
+digraph
+{
+rankdir=TB;
+nodesep=0.4;
+ranksep=1.0;
+  label ="leaf_constructor(&tree, 11);";
+labelloc=t;
+leaf_0x603000001bd0 [label = "{index = 0x603000001bd0 | val = 11 | {left = 0x0 | right = 0x0}}",                  style = "rounded, filled",                     fillcolor = "#35c986ff", fontcolor = "#000000", shape = Mrecord];
+
+}
